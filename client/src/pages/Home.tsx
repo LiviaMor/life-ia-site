@@ -7,12 +7,6 @@ import { useState } from "react";
  * Design: Modernismo Corporativo com Ênfase em Dados
  * Paleta: Azul profundo (#0F3A7D) + Ciano (#00D9FF) + Cinza (#2D3E50)
  * Tipografia: Poppins (títulos) + Inter (corpo)
- * 
- * Baseado na documentação oficial:
- * - README.md: Visão geral e arquitetura
- * - PIPELINE_HOSPITAIS_GOIAS_IMPLEMENTADO.md: Mapeamento de hospitais
- * - PIPELINE_RAG_FOCADO_IMPLEMENTADO.md: Lógica de peneira
- * - MS_INGESTAO_IMPLEMENTADO.md: Ingestão de dados em tempo real
  */
 
 export default function Home() {
@@ -69,7 +63,7 @@ export default function Home() {
               LIFE IA - <span className="text-accent">Regulação Autônoma</span>
             </h1>
             <p className="text-lg text-gray-200 mb-8 leading-relaxed">
-              LIFE IA: Transformando a complexidade da regulação hospitalar em agilidade para salvar vidas através de interoperabilidade inteligente. Desenvolvido para o SUS-Goiás com IA aberta e 100% em conformidade com LGPD.
+              LIFE IA: Transformando a complexidade da regulação hospitalar em agilidade para salvar vidas através de interoperabilidade inteligente. Desenvolvido para o SUS-Goiás e 100% em conformidade com a LGPD.
             </p>
             <div className="flex gap-4">
               <a href="mailto:contato@liviamor.com" className="inline-flex">
@@ -112,7 +106,7 @@ export default function Home() {
               {
                 icon: XCircle,
                 title: "Decisões Manuais Lentas",
-                desc: "Processamento humano lento e propenso a erros. Exemplo: dor lombar encaminhada para HUGO (trauma).",
+                desc: "Processamento humano lento e propenso a erros de encaminhamento, o que gera retrabalho e atrasa o atendimento.",
               },
             ].map((item, i) => {
               const Icon = item.icon;
@@ -147,22 +141,19 @@ export default function Home() {
             {[
               {
                 layer: "Ingestão",
-                tech: "Tesseract OCR",
-                weight: "30%",
+                tech: "Digitalização Inteligente",
                 func: "Digitaliza laudos e guias físicas em tempo real, eliminando papel e erro humano na entrada de dados.",
                 icon: Database,
               },
               {
                 layer: "Inteligência",
-                tech: "BioBERT v1.1",
-                weight: "60%",
-                func: "Especializada em NLP clínico, interpreta contexto médico e extrai entidades clínicas com precisão científica.",
+                tech: "NLP Clínico Especializado",
+                func: "Interpreta o contexto médico e extrai as informações clínicas relevantes com precisão.",
                 icon: Brain,
               },
               {
                 layer: "Síntese",
-                tech: "Llama 3 (LLM)",
-                weight: "10%",
+                tech: "Apoio à Decisão",
                 func: "Consolida dados complexos em recomendações executivas para apoio à decisão do médico regulador.",
                 icon: Zap,
               },
@@ -190,7 +181,6 @@ export default function Home() {
                   </div>
                   <div className="flex items-center gap-2 mb-3">
                     <p className="text-sm font-mono text-accent">{item.tech}</p>
-                    <span className="text-xs bg-accent/20 text-accent px-2 py-1 rounded">Peso: {item.weight}</span>
                   </div>
                   <p className="text-sm text-muted-foreground leading-relaxed">{item.func}</p>
                 </div>
@@ -208,19 +198,19 @@ export default function Home() {
                   step: 1,
                   icon: Filter,
                   title: "Peneira 1: Especialidade",
-                  desc: "Filtra hospitais que têm a especialidade necessária. Exemplo: Histerectomia remove HDT (Doenças Tropicais) e HUGO (Trauma).",
+                  desc: "Considera apenas as unidades que oferecem a especialidade clínica necessária para o caso.",
                 },
                 {
                   step: 2,
                   icon: Layers,
                   title: "Peneira 2: Complexidade",
-                  desc: "Baseado no CID, prioriza hospitais adequados. Trauma grave (S06) → HUGO/HUGOL. Ortopedia eletiva (M54) → remove HUGO.",
+                  desc: "Avalia a gravidade e a complexidade do caso para direcionar à unidade com o nível de atenção adequado.",
                 },
                 {
                   step: 3,
                   icon: MapPin,
-                  title: "Peneira 3: Localidade",
-                  desc: "Prioriza hospitais regionais para não saturar capital. Formosa → Hospital de Formosa. Anápolis → HEAPA.",
+                  title: "Peneira 3: Regionalização",
+                  desc: "Prioriza unidades regionais para agilizar o atendimento e evitar a sobrecarga da capital.",
                 },
               ].map((item, i) => {
                 const Icon = item.icon;
@@ -269,7 +259,7 @@ export default function Home() {
               },
               {
                 title: "Área Hospitalar",
-                desc: "Solicitação de regulação com upload de documentos (laudos, guias). Análise automática por IA com OCR + BioBERT.",
+                desc: "Solicitação de regulação com upload de documentos (laudos, guias). Análise automática por IA a partir dos documentos enviados.",
                 icon: Building2,
               },
               {
@@ -372,8 +362,8 @@ export default function Home() {
                 <div className="w-10 h-10 bg-accent/20 rounded-lg flex items-center justify-center mx-auto mb-3">
                   <Unlock className="w-5 h-5 text-accent" />
                 </div>
-                <h4 className="font-semibold text-primary mb-2">IA 100% Aberta</h4>
-                <p className="text-sm text-muted-foreground">Modelos open-source com documentação de treinamento</p>
+                <h4 className="font-semibold text-primary mb-2">IA Transparente</h4>
+                <p className="text-sm text-muted-foreground">Decisões explicáveis e auditáveis de ponta a ponta</p>
               </div>
               <div>
                 <div className="w-10 h-10 bg-accent/20 rounded-lg flex items-center justify-center mx-auto mb-3">
@@ -401,19 +391,19 @@ export default function Home() {
             <div className="bg-gray-50 p-8 rounded-lg border border-border">
               <h3 className="font-bold text-primary mb-4">Backend & IA</h3>
               <ul className="space-y-3 text-sm text-muted-foreground">
-                <li>Python 3.11+ com FastAPI</li>
-                <li>BioBERT v1.1 (NLP Clínico)</li>
-                <li>Llama 3 (LLM)</li>
-                <li>Tesseract OCR</li>
-                <li>PostgreSQL 15+</li>
+                <li>APIs de alto desempenho</li>
+                <li>Modelos de NLP clínico especializados</li>
+                <li>Modelos de linguagem para síntese</li>
+                <li>Digitalização inteligente de documentos</li>
+                <li>Banco de dados relacional robusto</li>
               </ul>
             </div>
             <div className="bg-gray-50 p-8 rounded-lg border border-border">
               <h3 className="font-bold text-primary mb-4">Frontend & DevOps</h3>
               <ul className="space-y-3 text-sm text-muted-foreground">
-                <li>React Native + Expo</li>
-                <li>TypeScript 5.0+</li>
-                <li>Docker & Docker Compose</li>
+                <li>Aplicativo mobile multiplataforma</li>
+                <li>Interfaces web responsivas</li>
+                <li>Infraestrutura containerizada</li>
                 <li>Dashboard em tempo real</li>
                 <li>Arquitetura de microserviços</li>
               </ul>
@@ -437,9 +427,9 @@ export default function Home() {
                 Agende uma Demo <ArrowRight className="ml-2 w-4 h-4" />
               </Button>
             </a>
-            <a href="https://github.com/LiviaMor/regulacao-ms" target="_blank" rel="noopener noreferrer">
+            <a href="mailto:contato@liviamor.com" target="_blank" rel="noopener noreferrer">
               <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
-                Ver Documentação
+                Fale com a Equipe
               </Button>
             </a>
           </div>
@@ -473,7 +463,6 @@ export default function Home() {
               <h4 className="font-semibold mb-4">Empresa</h4>
               <ul className="space-y-2 text-sm">
                 <li><a href="#" className="hover:text-white transition">Sobre</a></li>
-                <li><a href="https://github.com/LiviaMor/regulacao-ms" className="hover:text-white transition">GitHub</a></li>
                 <li><a href="mailto:contato@liviamor.com" className="hover:text-white transition">Contato</a></li>
               </ul>
             </div>
@@ -482,7 +471,6 @@ export default function Home() {
               <ul className="space-y-2 text-sm">
                 <li><a href="#" className="hover:text-white transition">Privacidade</a></li>
                 <li><a href="#" className="hover:text-white transition">LGPD</a></li>
-                <li><a href="#" className="hover:text-white transition">Licença MIT</a></li>
               </ul>
             </div>
           </div>

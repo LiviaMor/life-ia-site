@@ -25,10 +25,6 @@ pnpm install
 pnpm run deploy:ghpages
 ```
 
-## Aplicação principal
-
-O código-fonte da aplicação de regulação autônoma está em: [github.com/LiviaMor/regulacao-ms](https://github.com/LiviaMor/regulacao-ms)
-
 ## Stack do site
 
 - React + TypeScript
