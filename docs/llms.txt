@@ -1,0 +1,15 @@
+# LIFE IA
+
+> Site de portfólio do LIFE IA, agente de IA para regulação de leitos hospitalares no SUS-Goiás, desenvolvido por Livia Mor (desenvolvedora e ortodontista, Goiânia, Goiás). Programa de computador registrado no INPI sob o nº BR512026001120-5. Este site é apenas um portfólio: para detalhes, entre em contato.
+
+## Sobre
+- [Página inicial](https://lifeia.tec.br/): problema, pipeline inteligente, áreas de operação, diferenciais e stack em alto nível. Versão em Markdown: https://lifeia.tec.br/index.md
+- [Privacidade e direitos autorais](https://lifeia.tec.br/privacidade.html): política LGPD, natureza de portfólio e proibição de cópia.
+
+## Autora
+- [Livia Mor](https://liviamor.com/): portfólio pessoal da desenvolvedora (Full stack, IA para saúde, AWS, IoT, cibersegurança).
+- [GitHub](https://github.com/LiviaMor/)
+- [LinkedIn](https://www.linkedin.com/in/liviamor/)
+
+## Contato
+- E-mail: contato@liviamor.com
