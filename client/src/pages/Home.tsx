@@ -63,7 +63,7 @@ export default function Home() {
               LIFE IA - <span className="text-accent">Regulação Autônoma</span>
             </h1>
             <p className="text-lg text-gray-200 mb-8 leading-relaxed">
-              LIFE IA: Transformando a complexidade da regulação hospitalar em agilidade para salvar vidas através de interoperabilidade inteligente. Desenvolvido para o SUS-Goiás e 100% em conformidade com a LGPD.
+              LIFE IA: Transformando a complexidade da regulação hospitalar em agilidade para salvar vidas através de interoperabilidade inteligente. Projetado para o SUS-Goiás, com a LGPD no centro do desenho. Este site é apenas um portfólio do projeto.
             </p>
             <div className="flex gap-4">
               <a href="mailto:contato@liviamor.com" className="inline-flex">
@@ -419,7 +419,7 @@ export default function Home() {
             Pronto para Transformar a Regulação Hospitalar?
           </h2>
           <p className="text-lg text-white/80 mb-8 max-w-2xl mx-auto">
-            Junte-se às instituições de saúde que já estão economizando tempo e salvando vidas com LIFE IA. Desenvolvido para Goiás, escalável para o Brasil.
+            Este site é um portfólio do projeto LIFE IA. Para detalhes, demonstração ou parceria, entre em contato. Desenvolvido para Goiás, pensado para escalar para o Brasil.
           </p>
           <div className="flex gap-4 justify-center">
             <a href="https://wa.me/5562998389886?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20demo%20do%20LIFE%20IA" target="_blank" rel="noopener noreferrer">
@@ -462,20 +462,21 @@ export default function Home() {
             <div>
               <h4 className="font-semibold mb-4">Empresa</h4>
               <ul className="space-y-2 text-sm">
-                <li><a href="#" className="hover:text-white transition">Sobre</a></li>
+                <li><a href="https://liviamor.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">Sobre a autora</a></li>
                 <li><a href="mailto:contato@liviamor.com" className="hover:text-white transition">Contato</a></li>
               </ul>
             </div>
             <div>
               <h4 className="font-semibold mb-4">Legal</h4>
               <ul className="space-y-2 text-sm">
-                <li><a href="#" className="hover:text-white transition">Privacidade</a></li>
-                <li><a href="#" className="hover:text-white transition">LGPD</a></li>
+                <li><a href="/privacidade.html" className="hover:text-white transition">Privacidade e direitos autorais</a></li>
+                <li><a href="/privacidade.html#lgpd" className="hover:text-white transition">LGPD</a></li>
               </ul>
             </div>
           </div>
           <div className="border-t border-white/10 pt-8 text-center text-sm text-white/60">
-            <p>&copy; 2026 LIFE IA. Todos os direitos reservados.</p>
+            <p>&copy; 2026 LIFE IA. Todos os direitos reservados. Software registrado no INPI sob o nº BR512026001120-5.</p>
+            <p className="mt-2">Site de portfólio. Para detalhes, <a href="mailto:contato@liviamor.com" className="underline hover:text-white">entre em contato</a>.</p>
           </div>
         </div>
       </footer>
